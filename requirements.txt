@@ -1,0 +1,23 @@
+# ──────────────────────────────────────────────────────────────
+# Зависимости проекта «Telegram Chat & User Parser»
+# ──────────────────────────────────────────────────────────────
+# Установка:
+#   python -m venv .venv
+#   .venv\Scripts\activate
+#   pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────
+
+# MTProto-клиент (работа от имени пользователя, не бота)
+# Проверено на 1.46.x: iter_participants отдаёт User с атрибутом .participant,
+# FloodWait обрабатывается на клиентском уровне.
+telethon>=1.38.0,<2.0
+
+# Переменные окружения из .env
+python-dotenv==1.0.1
+
+# Прогресс-бары в консоли
+tqdm==4.67.1
+
+# Стандартная библиотека (не требует установки):
+#   asyncio, json, logging, os, re, signal, sys, time, random,
+#   datetime, dataclasses, pathlib, argparse
